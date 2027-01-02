@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.1](https://github.com/Replen-Harness/replen-base/compare/v0.2.0...v0.2.1) - 2027-01-02
+
+### Other
+
+- update Cargo.toml dependencies
+
 ## 0.2.0
 
 - Restructure into 14 single-package repositories with `replen-base` as the
